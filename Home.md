@@ -1,0 +1,1 @@
+Việc xử lý đồ họa, game và phần mềm là điều không hề dễ dàng đối với . Chính vì thế, GPU (Card xử lý đồ họa) đã xuất hiện giúp cải thiện những khó khăn mà CPU gặp phải. Nhờ có sự hỗ trợ từ GPU mà người dùng có thể thỏa sức thực hiện những tác vụ “nặng” như chơi game, tạo ra những bản thiết kế đồ họa hay xử lý video
